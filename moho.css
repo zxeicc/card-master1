@@ -1,0 +1,80 @@
+/* style text */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+} 
+.cardff{
+    background-image: url("bg.png");
+
+    height:240px;
+    width: 100%;
+    max-width: 380px;
+    position: relative;
+    padding: 25px;
+    border-radius: 28px;
+    box-shadow: 0 5px 10px RGBA(0, 0, 0, 0.1);
+
+
+
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+.logo{
+    display: flex;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e3F2fd;
+    min-height: 100vh;
+}
+.lo{
+    width: 48px;
+    margin-right: 10px;
+
+}
+.logo .maa{
+    color: #e3F2fd;
+    margin: 5px ;
+    font-size: 16px;
+    font-weight: 400;
+}
+.chip{
+    width: 60px;
+}
+.dalit h5,h6{
+    color: #e3F2fd;
+
+}
+h6{
+    font-weight: 500;
+    font-size: 16px;
+}
+h5{
+    font-size: 20px;
+font-weight: 300;
+    letter-spacing: 1px; 
+}
+.nono{
+    margin-top: 10px;
+}
+.dalit{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.dalit .valid{
+
+}
